@@ -3,6 +3,7 @@ Independent Full-Stack Developer & Freelancer|📍Blr,India
 I build business websites, AI applications, automation systems and desktop software with a focus on solving real-world problems through technology.
 
 🚀 Projects in Development:
+
 01. VERIXA INTELLIGENCE
 Device Intelligence & Retail Technology
 
@@ -12,8 +13,6 @@ A unified platform designed to improve transparency, trust and efficiency in the
 - Customers:Understand device condition through detailed inspection reports before purchasing.
 - Remote Buyers:Access digital device reports, QR-based verification and authorized live inspection evidence.
 
-Purpose:Reduce manual work, improve seller credibility and help customers purchase with confidence — both in-store and online.
-
 02. DOCMINT
 AI-Powered Document & Business Intelligence
 
@@ -22,8 +21,6 @@ An industry-independent platform designed to convert everyday business documents
 - Verification:Identify discrepancies, duplicate records and potential billing errors.
 - Automation:Simplify document processing, approvals and financial workflows.
 - Intelligence:Analyse expenses, supplier pricing and business records.
-
-Purpose:Reduce manual data entry, prevent costly errors and help businesses make better financial decisions.
 
  💻 Areas of Focus:
 - AI applications and intelligent automation
@@ -37,4 +34,4 @@ Build with purpose. Design with clarity. Solve problems that matter.
 
 Contact:
 Available for paid development projects and business enquiries.
-📧Email:monish.gowdru01@gmail.com
+📧Email: monish.gowdru01@gmail.com
