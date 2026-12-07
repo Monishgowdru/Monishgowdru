@@ -1,7 +1,7 @@
 # Monish MS
 
 **Independent Full-Stack Developer & Technology Partner**  
-Bengaluru, India
+📍 Bengaluru, India
 
 I build business websites, intelligent automation systems and custom software. My work brings together design, engineering and business thinking, with a focus on solving practical problems.
 
@@ -9,7 +9,7 @@ I build business websites, intelligent automation systems and custom software. M
 
 ---
 
-## Independent Projects
+## ◈ Independent Projects
 
 ### VERIXA Intelligence
 *Device Intelligence & Retail Technology*
@@ -27,14 +27,14 @@ An AI-powered platform in development that aims to turn everyday business docume
 
 ---
 
-## What I Work On
+## ⚡ What I Work On
 
 - Business websites and digital experiences
 - AI integration and workflow automation
 - Custom software and business systems
 - Interactive product interfaces
 
-## Contact
+## ✉️ Contact
 
 Available for paid projects and business collaborations.
 
