@@ -1,52 +1,41 @@
-# Monish Gowdru
+# Monish MS
 
-**Independent Full-Stack Developer & Freelancer**  
-📍 Bengaluru, India
+**Independent Full-Stack Developer & Technology Partner**  
+Bengaluru, India
 
-I develop business websites, AI applications, automation systems and desktop software. My focus is on building reliable, well-designed products that simplify business operations and improve customer experiences.
+I build business websites, intelligent automation systems and custom software. My work brings together design, engineering and business thinking, with a focus on solving practical problems.
 
-## 🚀 Projects in Development
+[**builtbymonish.dev**](https://builtbymonish.dev)
 
-### 01 — VERIXA INTELLIGENCE
+---
+
+## Independent Projects
+
+### VERIXA Intelligence
 *Device Intelligence & Retail Technology*
 
-I'm building VERIXA to modernise how refurbished laptops are inspected, managed, presented and sold.
+A platform in development for the refurbished electronics industry, focused on simplifying device inspections, improving retail operations and building greater transparency between sellers and customers.
 
-- **Device Diagnostics:** One-click hardware inspection and system health assessment.
-- **Retail Operations:** Inventory, pricing, profitability, warranty and customer management.
-- **Customer Experience:** Transparent inspection reports that help buyers understand device condition before purchasing.
-- **Remote Sales:** Digital device reports, QR-based verification and authorised live inspection evidence.
+[Explore VERIXA](https://builtbymonish.dev/work/verixa/)
 
-VERIXA aims to reduce operational workload, strengthen seller credibility and enable informed purchasing decisions for both in-store and online customers.
+### DOCMINT
+*Document & Business Intelligence*
 
-### 02 — DOCMINT
-*AI-Powered Document & Business Intelligence*
+An AI-powered platform in development that aims to turn everyday business documents into structured financial information, simplify repetitive workflows and support better business decisions.
 
-I'm developing DOCMINT to help businesses manage financial documents without relying heavily on manual data entry and repetitive paperwork.
+[Explore DOCMINT](https://builtbymonish.dev/work/docmint/)
 
-- **Document Processing:** Extract structured information from invoices, receipts and business documents.
-- **Intelligent Verification:** Identify duplicate records, discrepancies and potential billing errors.
-- **Workflow Automation:** Simplify document processing, approvals and financial operations.
-- **Business Intelligence:** Analyse expenses, supplier pricing and financial records.
+---
 
-DOCMINT aims to save operational time, improve data accuracy and give businesses better visibility into their financial activities.
+## What I Work On
 
-## 💻 Areas of Focus
+- Business websites and digital experiences
+- AI integration and workflow automation
+- Custom software and business systems
+- Interactive product interfaces
 
-- Full-stack web development
-- AI applications and workflow automation
-- Desktop software development
-- Business and enterprise solutions
-- API development and integration
-- Software architecture and security
-- UI/UX design and interactive experiences
+## Contact
 
-## 🛠 Development Philosophy
+Available for paid projects and business collaborations.
 
-I believe good software should be easy to use, dependable and built around the people who use it. I value thoughtful design, practical functionality and continuous improvement over unnecessary complexity.
-
-
-
-Available for paid freelance projects, custom software development and business collaborations.
-
-📧 **Email:** [monish.gowdru01@gmail.com](mailto:monish.gowdru01@gmail.com)
+[Website](https://builtbymonish.dev) · [Email](mailto:monish.gowdru01@gmail.com)
